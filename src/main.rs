@@ -79,7 +79,7 @@ type AppMessage = (Level, String);
 async fn main() -> Result<()> {
     // Safety: This is required to find the os certificates.
     unsafe {
-        openssl_probe::init_openssl_env_vars();
+        openssl_probe::try_init_openssl_env_vars();
     }
 
     let config = Config::init_from_env().context("unable to parse environment")?;
