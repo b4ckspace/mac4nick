@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "css-build": "node-sass --omit-source-map-url --output-style compressed sass/style.scss css/style.css",
+    "css-build": "sass --no-source-map --style=compressed sass/style.scss css/style.css",
     "css-watch": "npm run css-build -- --watch",
     "start": "npm run css-watch"
   },
@@ -13,6 +13,6 @@
   "license": "ISC",
   "devDependencies": {
     "bulma": "^0.9.0",
-    "node-sass": "^4.14.1"
+    "sass": "^1.109.0"
   }
 }
