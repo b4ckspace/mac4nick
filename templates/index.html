@@ -21,7 +21,7 @@
     </section>
 
     {% for message in messages %}
-    <div class="notification is-{{ message.0 | lower }}">
+    <div class="notification is-{% if matches!(message.0, axum_messages::Level::Error) %}danger{% else %}{{ message.0 | lower }}{% endif %}">
       <button class="delete"></button>
       {{ message.1 }}
     </div>
