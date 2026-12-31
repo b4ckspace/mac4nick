@@ -1,21 +1,19 @@
 @charset "utf-8";
 
-@import "../node_modules/bulma/sass/utilities/_all.sass";
-@import "../node_modules/bulma/sass/base/_all.sass";
-@import "../node_modules/bulma/sass/helpers/_all.sass";
-@import "../node_modules/bulma/sass/elements/box.sass";
-@import "../node_modules/bulma/sass/elements/button.sass";
-@import "../node_modules/bulma/sass/elements/container.sass";
-@import "../node_modules/bulma/sass/elements/content.sass";
-@import "../node_modules/bulma/sass/elements/icon.sass";
-@import "../node_modules/bulma/sass/elements/notification.sass";
-@import "../node_modules/bulma/sass/elements/other.sass";
-@import "../node_modules/bulma/sass/elements/table.sass";
-@import "../node_modules/bulma/sass/elements/title.sass";
-@import "../node_modules/bulma/sass/form/_all.sass";
-@import "../node_modules/bulma/sass/components/card.sass";
-@import "../node_modules/bulma/sass/layout/hero.sass";
-@import "../node_modules/bulma/sass/layout/section.sass";
+@forward "../node_modules/bulma/sass/themes";
+@forward "../node_modules/bulma/sass/base";
+@forward "../node_modules/bulma/sass/elements/box";
+@forward "../node_modules/bulma/sass/elements/button";
+@forward "../node_modules/bulma/sass/elements/delete";
+@forward "../node_modules/bulma/sass/elements/icon";
+@forward "../node_modules/bulma/sass/elements/notification";
+@forward "../node_modules/bulma/sass/elements/table";
+@forward "../node_modules/bulma/sass/elements/title";
+@forward "../node_modules/bulma/sass/layout/container";
+@forward "../node_modules/bulma/sass/layout/hero";
+@forward "../node_modules/bulma/sass/layout/section";
+@forward "../node_modules/bulma/sass/helpers/color";
+@forward "../node_modules/bulma/sass/helpers/typography";
 
 @media screen and (max-width: 768px) {
   .table.has-mobile-cards thead { display: none }
